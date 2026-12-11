@@ -8,9 +8,11 @@
 <script>
   // Nätet har flyttat. Skicka vidare till samma sida på natet.org (sökväg, ?… och #/… följer med).
   var p = location.pathname.replace(/^\/omstallningsplatser\/?/, '/');
-  location.replace('https://natet.org' + p + location.search + location.hash);
+  // ?gamla visar att man kommer från den gamla appen: då ser man en ruta om att byta till den nya.
+  var q = location.search ? location.search + '&gamla' : '?gamla';
+  location.replace('https://natet.org' + p + q + location.hash);
 </script>
-<meta http-equiv="refresh" content="0; url=https://natet.org/">
+<meta http-equiv="refresh" content="0; url=https://natet.org/?gamla">
 </head>
 <body style="font-family: system-ui, sans-serif; padding: 2rem">
 <p>Nätet har flyttat till <a href="https://natet.org/">natet.org</a>.</p>
