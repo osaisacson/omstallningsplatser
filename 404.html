@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nätet har flyttat till natet.org</title>
+<link rel="canonical" href="https://natet.org/">
+<script>
+  // Nätet har flyttat. Skicka vidare till samma sida på natet.org (sökväg, ?… och #/… följer med).
+  var p = location.pathname.replace(/^\/omstallningsplatser\/?/, '/');
+  location.replace('https://natet.org' + p + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="0; url=https://natet.org/">
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 2rem">
+<p>Nätet har flyttat till <a href="https://natet.org/">natet.org</a>.</p>
+</body>
+</html>
